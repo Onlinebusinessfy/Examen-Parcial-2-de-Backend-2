@@ -1,0 +1,46 @@
+body{
+    font-family: Arial;
+    background-color: aliceblue;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.agregar{
+    color: rgb(10, 10, 159);
+    display: flex;
+    justify-content: center;
+}
+
+form{
+    margin-bottom:20px;
+}
+
+table{
+    border-collapse: collapse;
+    background-color: antiquewhite;
+}
+
+th, td{
+    border:1px solid black;
+    padding:5px;
+}
+
+button{
+    padding:5px 10px;
+    font-weight: bold;
+}
+
+.registrados{
+    margin-bottom: 20px;
+}
+
+.autor{
+    text-align: right;
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 30px;
+}
